@@ -37,22 +37,7 @@ The demo does not show icons, `unelevated`, `fullwidth`, `--dw-button-height`, o
 
 ## Release
 
-GitHub Actions releases the package with `semantic-release` when you push to one of these branches:
-
-| Branch | Release |
-|---|---|
-| `master` | A normal release on npm. |
-| `feature/*` or `fix/*` | A test version, in the snapshot registry. |
-
-The commit messages decide the new version:
-
-| Commit message | Version |
-|---|---|
-| Starts with `fix:` or `perf:` | Patch, such as 1.0.0 to 1.0.1 |
-| Starts with `feat:` | Minor, such as 1.0.0 to 1.1.0 |
-| Has `BREAKING CHANGE:` in the footer | Major, such as 1.0.0 to 2.0.0 |
-
-Other types, such as `docs:`, do not make a release. Do not change `version` in `package.json`. `semantic-release` sets it.
+GitHub Actions releases this package. See [How we release packages](https://github.com/DreamworldSolutions/dw-button/blob/master/docs/release.md).
 
 ## Decisions
 
